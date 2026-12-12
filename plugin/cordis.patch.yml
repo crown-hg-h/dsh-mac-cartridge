@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-mac-cartridge
+      name: '@local/dsh-mac-cartridge'

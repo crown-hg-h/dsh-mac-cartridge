@@ -1,0 +1,24 @@
+.DS_Store
+helper/.build/
+
+# Only the current installer is published with the source.
+/dist/*
+!/dist/local-dsh-mac-cartridge-0.2.16.tgz
+
+# Unused assets and captures from the first promo cut.
+/film/public/scroll/
+/film/public/first.png
+/film/public/second.png
+/film/public/dsh.png
+/film/Poster.swift
+/film/icons.mjs
+/media/海边放映会.pdf
+
+# Developer-local settings and dependency caches.
+node_modules/
+.env
+.env.*
+!.env.example
+*.local
+*.log
+*.dSYM/
